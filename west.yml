@@ -1,0 +1,16 @@
+# Copyright (c) 2023-2025 tinyVision.ai Inc.
+# SPDX-License-Identifier: MIT
+
+manifest:
+  projects:
+    - name: zephyr
+      url: https://github.com/zephyrproject-rtos/zephyr
+      revision: df7ac29b3886d29eacd0975e16e9c84187534c20
+      import:
+        name-allowlist:
+          - zephyr
+          - mcuboot
+          - hal_nxp 
+          - cmsis
+          - cmsis_6
+
